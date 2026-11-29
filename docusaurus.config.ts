@@ -57,10 +57,12 @@ const config: Config = {
           rehypePlugins: [rehypeKatex],
         },
         blog: {
-          blogSidebarCount: "ALL",
-          blogSidebarTitle: "All our posts",
+          blogSidebarCount: 0,
           showReadingTime: true,
+          onUntruncatedBlogPosts: "ignore",
           editUrl: `https://github.com/apache/${siteRepoName}/tree/master/`,
+          remarkPlugins: [remarkMath],
+          rehypePlugins: [rehypeKatex],
         },
         theme: {
           customCss: "./src/css/custom.css",
@@ -113,6 +115,11 @@ const config: Config = {
           docId: "community",
           position: "right",
           label: "Community",
+        },
+        {
+          to: "/blog",
+          label: "Blog",
+          position: "right",
         },
         {
           type: "dropdown",

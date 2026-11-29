@@ -185,3 +185,86 @@
 .footer__links {
   text-align: center;
 }
+
+/* ── Editorial blog layout (Modal / Medium inspired) ───────── */
+.blog-wrapper .container > .row {
+  justify-content: center;
+}
+
+.blog-wrapper main.col {
+  max-width: 760px;
+  margin-inline: auto;
+  padding-top: 1.5rem;
+  padding-bottom: 4rem;
+}
+
+.blog-wrapper article header h1,
+.blog-wrapper article header h2 {
+  font-family: var(--ifm-heading-font-family);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.85rem;
+}
+
+.blog-wrapper .markdown {
+  font-size: 1.0625rem;
+  line-height: 1.78;
+}
+
+.blog-wrapper .markdown h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.9rem;
+  font-size: 1.5rem;
+  letter-spacing: -0.015em;
+}
+
+.blog-wrapper .markdown p,
+.blog-wrapper .markdown ul,
+.blog-wrapper .markdown ol {
+  margin-bottom: 1.35rem;
+}
+
+.blog-wrapper .markdown blockquote {
+  border-left: 3px solid var(--teal-500);
+  background: var(--teal-50);
+  border-radius: 0 var(--ifm-global-radius) var(--ifm-global-radius) 0;
+  padding: 0.9rem 1.25rem;
+  margin: 1.75rem 0;
+  color: var(--teal-900);
+}
+
+.blog-wrapper .markdown blockquote > p:last-child {
+  margin-bottom: 0;
+}
+
+.blog-wrapper .markdown img {
+  border-radius: var(--ifm-global-radius);
+  display: block;
+  margin: 1.5rem auto;
+}
+
+.markdown table img[src*='github.com'] {
+  width: 40px;
+  height: 40px;
+  max-width: none;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.blog-list-page .blog-wrapper article,
+.blog-tags-post-list-page .blog-wrapper article {
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--neutral-200);
+  border-radius: var(--ifm-card-border-radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .blog-list-page .blog-wrapper article,
+  .blog-tags-post-list-page .blog-wrapper article {
+    padding: 1.35rem;
+  }
+}

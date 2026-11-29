@@ -63,6 +63,34 @@ We welcome contributions! Please check our [contribution guidelines](/docs/contr
 
 You can also join the community on `#otava` channel in official ASF Slack. [Sign up for an ASF Slack account](https://s.apache.org/slack-invite).
 
+## PPMC and Committers
+
+### PPMC
+
+| | Apache ID | Name |
+| --- | --- | --- |
+| [![Alex Sorokoumov](https://github.com/Gerrrr.png?size=160)](https://github.com/Gerrrr) | `asorokoumov` | [Alex Sorokoumov](https://github.com/Gerrrr) |
+| [![Denis Shchepakin](https://github.com/Sowiks.png?size=160)](https://github.com/Sowiks) | `denis` | [Denis Shchepakin](https://github.com/Sowiks) |
+| [![Enrico Olivelli](https://github.com/eolivelli.png?size=160)](https://github.com/eolivelli) | `eolivelli` | [Enrico Olivelli](https://github.com/eolivelli) |
+| [![Henrik Ingo](https://github.com/henrikingo.png?size=160)](https://github.com/henrikingo) | `henrik` | [Henrik Ingo](https://github.com/henrikingo) |
+| [![Lari Hotari](https://github.com/lhotari.png?size=160)](https://github.com/lhotari) | `lhotari` | [Lari Hotari](https://github.com/lhotari) |
+| [![Michael Semb Wever](https://github.com/michaelsembwever.png?size=160)](https://github.com/michaelsembwever) | `mck` | [Michael Semb Wever](https://github.com/michaelsembwever) |
+| [![Sean McCarthy](https://github.com/smccarthy788.png?size=160)](https://github.com/smccarthy788) | `seanmccarthy` | [Sean McCarthy](https://github.com/smccarthy788) |
+| [![Dave Fisher](https://github.com/dave2wave.png?size=160)](https://github.com/dave2wave) | `wave` | [Dave Fisher](https://github.com/dave2wave) |
+
+### Committers
+
+| | Apache ID | Name |
+| --- | --- | --- |
+| [![Alex Sorokoumov](https://github.com/Gerrrr.png?size=160)](https://github.com/Gerrrr) | `asorokoumov` | [Alex Sorokoumov](https://github.com/Gerrrr) |
+| [![Denis Shchepakin](https://github.com/Sowiks.png?size=160)](https://github.com/Sowiks) | `denis` | [Denis Shchepakin](https://github.com/Sowiks) |
+| [![Enrico Olivelli](https://github.com/eolivelli.png?size=160)](https://github.com/eolivelli) | `eolivelli` | [Enrico Olivelli](https://github.com/eolivelli) |
+| [![Henrik Ingo](https://github.com/henrikingo.png?size=160)](https://github.com/henrikingo) | `henrik` | [Henrik Ingo](https://github.com/henrikingo) |
+| [![Lari Hotari](https://github.com/lhotari.png?size=160)](https://github.com/lhotari) | `lhotari` | [Lari Hotari](https://github.com/lhotari) |
+| [![Michael Semb Wever](https://github.com/michaelsembwever.png?size=160)](https://github.com/michaelsembwever) | `mck` | [Michael Semb Wever](https://github.com/michaelsembwever) |
+| [![Sean McCarthy](https://github.com/smccarthy788.png?size=160)](https://github.com/smccarthy788) | `seanmccarthy` | [Sean McCarthy](https://github.com/smccarthy788) |
+| [![Dave Fisher](https://github.com/dave2wave.png?size=160)](https://github.com/dave2wave) | `wave` | [Dave Fisher](https://github.com/dave2wave) |
+
 ## Code of Conduct
 
 The Apache Otava community adheres to the [Apache Code of Conduct](https://www.apache.org/foundation/policies/conduct.html). We expect all
