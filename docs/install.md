@@ -25,7 +25,7 @@ under the License.
 
 ## Install using pip
 
-Otava requires Python 3.8.  If you don't have python 3.8, use pyenv to install it.
+Otava requires Python 3.10–3.14.  If you don't have a supported Python version, use pyenv to install one.
 
 ```bash
 pip install apache-otava
