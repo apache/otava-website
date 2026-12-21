@@ -31,12 +31,14 @@ Every workload has different noise characteristics and tolerance for change. Ota
 | --- | --- | --- |
 | `-P`, `--p-value` | `0.001` | Maximum accepted p-value for a candidate change point |
 | `--window` | `50` | Number of data points analyzed in each sliding window |
-| `-M`, `--magnitude` | `0.0` | Minimum relative change in mean (`abs(new_mean / old_mean - 1.0)`) |
-| `--orig-edivisive` | `false` | Uses the original unwindowed E-divisive permutation test |
+| `-M`, `--magnitude` | `0.0` | Relative mean-change threshold a candidate change point must strictly exceed |
+| `--orig-edivisive` | `false` | Uses the original unwindowed E-divisive permutation test (ignores `--window` and `--magnitude`) |
 
 ### `-P`, `--p-value` (default: `0.001`)
 
-The p-value represents the probability that a detected shift happened by random chance rather than a real difference between distributions.
+The p-value measures how surprising the observed difference is under the assumption that nothing has changed. More precisely, it is the probability of observing a test statistic at least as extreme as the one obtained if that assumption holds.
+
+The smaller the p-value, the stronger the evidence for a change. The `--p-value` option controls how much evidence Otava requires before accepting a change point:
 
 - **Lower values** (e.g., `0.0001`) make detection **stricter**, requiring stronger statistical evidence and reducing false positives on noisy metrics.
 - **Higher values** (e.g., `0.01` or `0.05`) make detection **more sensitive**, helping catch smaller or shorter regressions at the cost of more false alarms.
@@ -52,17 +54,20 @@ As a rule of thumb, keep `--window` large enough to absorb normal run-to-run noi
 
 ### `-M`, `--magnitude` (default: `0.0`)
 
-Even when a change is statistically significant (low p-value), it may be too small to matter operationally. `--magnitude` filters out changes whose relative mean shift is below the given threshold:
+Even when a change is statistically significant (low p-value), it may be too small to matter operationally. `--magnitude` retains only changes whose relative mean shift (evaluated in both forward and backward directions) strictly exceeds the given threshold:
 
 ```text
-abs(new_mean / old_mean - 1.0) >= magnitude
+max(
+  abs(new_mean / old_mean - 1.0),
+  abs(old_mean / new_mean - 1.0),
+) > magnitude
 ```
 
-For example, setting `--magnitude 0.05` ignores any detected shift smaller than 5%, even if its p-value is below `--p-value`.
+For example, setting `--magnitude 0.05` filters out any detected shift of 5% or less, even if its p-value is below `--p-value`.
 
 ### `--orig-edivisive` (default: `false`)
 
-By default, Otava uses the windowed Hunter algorithm (Student's t-test with sliding windows and weak change-point re-evaluation). Passing `--orig-edivisive` switches back to the original E-divisive permutation test without windowing. In most cases, the default algorithm is faster, deterministic, and better suited for continuous CI monitoring.
+By default, Otava uses the windowed Hunter algorithm (Student's t-test with sliding windows and weak change-point re-evaluation). Passing `--orig-edivisive` switches back to the original E-divisive permutation test without windowing. Note that this mode only uses `--p-value` — it ignores `--window` and disables `--magnitude` filtering, so small shifts are still reported even if `--magnitude` is set. In most cases, the default algorithm is faster, deterministic, and better suited for continuous CI monitoring.
 
 ## Example: Choosing `--window`
 
