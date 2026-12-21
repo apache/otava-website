@@ -34,8 +34,8 @@ Research papers, preprints, industry case studies, and conference presentations 
 
 ## Preprints & Data Challenges
 
-- [*8 Years of Optimizing Apache Otava: How disconnected open source developers took an algorithm from n³ to constant time*](https://arxiv.org/abs/2505.06758) ([PDF](https://blog.nyrkio.com/wp-content/uploads/2025/05/8-Years-of-Optimizing-Apache-Otava.pdf))
-- [*Detection of Performance Changes in MooBench Results Using Nyrkiö on GitHub Actions*](https://arxiv.org/abs/2510.11310)
+- [*8 Years of Optimizing Apache Otava: How disconnected open source developers took an algorithm from n³ to constant time*](https://arxiv.org/abs/2505.06758) ([PDF](https://arxiv.org/pdf/2505.06758))
+- [*Detection of Performance Changes in MooBench Results Using Nyrkiö on GitHub Actions*](https://arxiv.org/abs/2510.11310) ([PDF](https://arxiv.org/pdf/2510.11310))
 - [ICPE 2022 Data Challenge Track](https://icpe2022.spec.org/tracks-and-submissions/data-challenge-track) ([ACM Proceedings](https://dl.acm.org/doi/proceedings/10.1145/3491204))
 
 ## Industry Case Studies & Presentations
