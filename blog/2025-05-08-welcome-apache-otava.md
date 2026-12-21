@@ -4,7 +4,7 @@ title: "Welcome Apache Otava (incubating): 8 Years from MongoDB and Hunter to th
 authors: [henrik]
 tags: [apache, history, change-point-detection]
 description: How a 2017 intern project at MongoDB evolved through DataStax Hunter, Confluent, and Nyrkiö into Apache Otava—and became 18,000x to 300,000x faster along the way.
-image: https://i0.wp.com/blog.nyrkio.com/wp-content/uploads/2025/05/tahdenlento_blogi.jpg?w=3324&ssl=1
+image: /img/blog/tahdenlento_blogi.jpg
 ---
 
 <!--
@@ -26,7 +26,7 @@ specific language governing permissions and limitations
 under the License.
 -->
 
-![Welcome Apache Otava (incubating)](https://i0.wp.com/blog.nyrkio.com/wp-content/uploads/2025/05/tahdenlento_blogi.jpg?w=3324&ssl=1)
+![Welcome Apache Otava (incubating)](/img/blog/tahdenlento_blogi.jpg)
 
 > Originally published by Henrik Ingo on May 8, 2025.
 
