@@ -33,16 +33,32 @@ You can verify releases using the provided signatures and checksums. The [KEYS](
 
 ## Latest Release
 
-### 0.8.0 (Latest)
+### 0.8.1 (Latest)
 
-Released: May 2026
+Released: December 2026
+
+Supports Python 3.10–3.14.
 
 | Package | Download | Signature | Checksum |
 |---------|----------|-----------|----------|
-| Source | [apache-otava-0.8.0-incubating-src.tar.gz](https://www.apache.org/dyn/closer.lua/incubator/otava/0.8.0-incubating/apache-otava-0.8.0-incubating-src.tar.gz) | [asc](https://downloads.apache.org/incubator/otava/0.8.0-incubating/apache-otava-0.8.0-incubating-src.tar.gz.asc) | [sha512](https://downloads.apache.org/incubator/otava/0.8.0-incubating/apache-otava-0.8.0-incubating-src.tar.gz.sha512) |
+| Source | [apache-otava-0.8.1-incubating-src.tar.gz](https://www.apache.org/dyn/closer.lua/incubator/otava/0.8.1-incubating/apache-otava-0.8.1-incubating-src.tar.gz) | [asc](https://downloads.apache.org/incubator/otava/0.8.1-incubating/apache-otava-0.8.1-incubating-src.tar.gz.asc) | [sha512](https://downloads.apache.org/incubator/otava/0.8.1-incubating/apache-otava-0.8.1-incubating-src.tar.gz.sha512) |
 
 
-[Release Notes](https://github.com/apache/otava/releases/tag/0.8.0-incubating) | [Documentation](/docs/getting-started)
+[Release Notes](https://github.com/apache/otava/releases/tag/0.8.1-incubating) | [Documentation](/docs/getting-started)
+
+## 0.7.x Maintenance Release
+
+### 0.7.1
+
+Released: December 2026
+
+Supports Python 3.8–3.10.
+
+| Package | Download | Signature | Checksum |
+|---------|----------|-----------|----------|
+| Source | [apache-otava-0.7.1-incubating-src.tar.gz](https://www.apache.org/dyn/closer.lua/incubator/otava/0.7.1-incubating/apache-otava-0.7.1-incubating-src.tar.gz) | [asc](https://downloads.apache.org/incubator/otava/0.7.1-incubating/apache-otava-0.7.1-incubating-src.tar.gz.asc) | [sha512](https://downloads.apache.org/incubator/otava/0.7.1-incubating/apache-otava-0.7.1-incubating-src.tar.gz.sha512) |
+
+[Release Notes](https://github.com/apache/otava/releases/tag/0.7.1-incubating)
 
 **Other ways to install:**
 
@@ -57,7 +73,7 @@ pip install apache-otava
 For a specific version:
 
 ```bash
-pip install apache-otava==0.8.0
+pip install apache-otava==0.8.1
 ```
 
 ## Install from Docker
@@ -71,7 +87,7 @@ docker pull apache/otava
 For a specific version:
 
 ```bash
-docker pull apache/otava:0.7.0
+docker pull apache/otava:0.8.1-incubating
 ```
 
 ## Build from Source
