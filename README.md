@@ -18,3 +18,17 @@ automatically reload if you change any of the source files.
 ## Build
 
 Run pnpm build to build the project.
+
+## Pre-commit
+
+This repository includes a `.pre-commit-config.yaml` that checks for undeclared `package.json` dependencies, runs TypeScript typechecking, and runs `docusaurus build` before commits:
+
+```bash
+pre-commit install
+```
+
+You can also run all hooks manually without installing the git hook:
+
+```bash
+pre-commit run --all-files
+```
