@@ -17,6 +17,7 @@
   "dependencies": {
     "@docusaurus/core": "*",
     "@docusaurus/preset-classic": "*",
+    "@docusaurus/theme-common": "*",
     "@mdx-js/react": "*",
     "clsx": "*",
     "motion": "^12.42.0",

@@ -106,6 +106,11 @@ const sidebars: SidebarsConfig = {
       ],
       collapsed: false,
     },
+    {
+      type: "doc",
+      id: "publications",
+      label: "Papers & Talks",
+    },
   ],
 };
 
