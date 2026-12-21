@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkapache_website_template)?globalThis.webpackChunkapache_website_template:globalThis.webpackChunkapache_website_template=[]).push([[903],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/blog","blogTitle":"Blog","authorsListPath":"/blog/authors"}')}}]);
