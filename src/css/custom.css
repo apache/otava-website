@@ -244,7 +244,7 @@
   margin: 1.5rem auto;
 }
 
-.markdown table img[src*='github.com'] {
+.docs-doc-id-community .markdown table img {
   width: 40px;
   height: 40px;
   max-width: none;
